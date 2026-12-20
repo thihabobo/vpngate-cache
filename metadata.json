@@ -1,15 +1,18 @@
 {
-  "last_updated_utc": "2026-12-20T18:06:21Z",
-  "total_servers": 98,
-  "japan_servers": 49,
+  "last_updated_utc": "2026-12-20T21:50:29Z",
+  "total_servers": 95,
+  "japan_servers": 56,
   "countries": {
-    "JP": 49,
-    "KR": 39,
-    "TH": 4,
+    "JP": 56,
     "US": 1,
+    "TH": 3,
+    "VN": 7,
+    "KR": 21,
+    "TW": 1,
+    "FR": 1,
     "RU": 3,
-    "NL": 1,
-    "HK": 1
+    "HU": 1,
+    "IN": 1
   },
   "status": "healthy"
 }
